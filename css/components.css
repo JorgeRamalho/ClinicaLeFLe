@@ -1,0 +1,160 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.85rem;
+  padding: 0.7rem 1.35rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  font-size: 0.92rem;
+  font-weight: 550;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition: transform 0.25s var(--ease-out), background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background: var(--color-sage-deep);
+  color: var(--color-white);
+}
+
+.btn-primary:hover {
+  background: var(--color-sage);
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: rgba(251, 250, 247, 0.45);
+  color: var(--color-white);
+}
+
+.btn-ghost:hover {
+  background: rgba(251, 250, 247, 0.1);
+  border-color: rgba(251, 250, 247, 0.75);
+}
+
+.btn-secondary {
+  background: transparent;
+  border-color: var(--color-sage);
+  color: var(--color-sage-deep);
+}
+
+.btn-secondary:hover {
+  background: rgba(74, 107, 90, 0.08);
+}
+
+.form {
+  background:
+    linear-gradient(160deg, rgba(251, 250, 247, 0.92), rgba(231, 236, 232, 0.75));
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  box-shadow: var(--shadow-soft);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem 1.1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.field-full {
+  grid-column: 1 / -1;
+}
+
+.field label {
+  font-size: var(--text-small);
+  font-weight: 550;
+  letter-spacing: 0.04em;
+  color: var(--color-sage-deep);
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  border: 1px solid var(--color-line);
+  background: rgba(251, 250, 247, 0.9);
+  border-radius: var(--radius-sm);
+  padding: 0.8rem 0.9rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--color-sage);
+  box-shadow: 0 0 0 3px rgba(143, 168, 148, 0.25);
+}
+
+.field.is-invalid input,
+.field.is-invalid select,
+.field.is-invalid textarea {
+  border-color: #a65d5d;
+}
+
+.field-error {
+  min-height: 1.1rem;
+  font-size: 0.78rem;
+  color: #8b3f3f;
+}
+
+.form-actions {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.form-note {
+  font-size: var(--text-small);
+  color: var(--color-ink-muted);
+}
+
+.form-feedback {
+  margin-top: 1rem;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-sm);
+  font-size: var(--text-small);
+  display: none;
+}
+
+.form-feedback.is-visible {
+  display: block;
+}
+
+.form-feedback.is-success {
+  background: rgba(143, 168, 148, 0.2);
+  color: var(--color-sage-deep);
+  border: 1px solid rgba(74, 107, 90, 0.25);
+}
+
+.form-feedback.is-error {
+  background: rgba(168, 100, 100, 0.12);
+  color: #7a3535;
+  border: 1px solid rgba(168, 100, 100, 0.28);
+}
+
+@media (max-width: 640px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,45 @@
+:root {
+  /* Marca */
+  --color-sage-deep: #2f4a3e;
+  --color-sage: #4a6b5a;
+  --color-sage-soft: #8fa894;
+  --color-champagne: #c9b8a0;
+  --color-blush: #d4b8b0;
+
+  /* Superfícies */
+  --color-stone: #f3f0eb;
+  --color-mist: #e7ece8;
+  --color-white: #fbfaf7;
+  --color-ink: #1f2421;
+  --color-ink-muted: #5c635e;
+  --color-line: rgba(47, 74, 62, 0.14);
+
+  /* Tipografia */
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Figtree", "Segoe UI", sans-serif;
+
+  --text-display: clamp(2.75rem, 6vw, 4.5rem);
+  --text-h2: clamp(1.85rem, 3vw, 2.45rem);
+  --text-h3: clamp(1.25rem, 2vw, 1.5rem);
+  --text-body: 1.0625rem;
+  --text-small: 0.875rem;
+
+  /* Espaço e forma */
+  --space-xs: 0.5rem;
+  --space-sm: 0.85rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4.5rem;
+  --space-2xl: 7rem;
+
+  --radius-sm: 0.35rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+
+  --shadow-soft: 0 18px 40px rgba(31, 36, 33, 0.08);
+  --max-width: 1120px;
+  --header-h: 4.5rem;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration: 0.55s;
+}

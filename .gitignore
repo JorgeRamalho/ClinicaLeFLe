@@ -1,0 +1,22 @@
+# Sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporários
+*.tmp
+*.log
+*_preview_*
+.cache/
+
+# Dependências (futuro)
+node_modules/
+dist/
+.env
+.env.*
