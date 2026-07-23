@@ -3,18 +3,30 @@
   const nav = document.querySelector("[data-nav]");
   const toggle = document.querySelector("[data-nav-toggle]");
   const year = document.querySelector("[data-year]");
+  const backToTop = document.querySelector("[data-back-to-top]");
 
   if (year) {
     year.textContent = String(new Date().getFullYear());
   }
 
   const onScroll = () => {
-    if (!header) return;
-    header.classList.toggle("is-scrolled", window.scrollY > 16);
+    const scrolled = window.scrollY > 16;
+    if (header) {
+      header.classList.toggle("is-scrolled", scrolled);
+    }
+    if (backToTop) {
+      backToTop.classList.toggle("is-visible", window.scrollY > 420);
+    }
   };
 
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
+
+  if (backToTop) {
+    backToTop.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
 
   if (toggle && nav) {
     toggle.addEventListener("click", () => {
